@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            text-align: center;
+            background: #f0f4ff;
+        }
+        header {
+            background: #142850;
+            color: white;
+            padding: 30px;
+        }
+        h1 { color: white; }
+        .content {
+            padding: 40px 15px;
+        }
+        button {
+            background: #007bff;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>என்னுடைய முதல் Website</p>
+    </header>
+
+    <div class="content">
+        <h2>வணக்கம் நண்பர்களே!</h2>
+        <p>எனது Website-க்கு உங்களை வரவேற்கிறேன்.</p>
+        <button onclick="alert('Thank You!')">
+            Click Here
+        </button>
+    </div>
+</body>
+</html>. 
